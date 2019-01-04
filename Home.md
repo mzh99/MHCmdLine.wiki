@@ -9,3 +9,6 @@ Notes:
 * Flags (from the command line) that don't match the accepted list are ignored.
 
 See MHCmdLine.Tests for an example usage.
+
+Currently targets .Net Standard 2.0 and .Net Framework 4.6.1.
+To use the NuGet package, refer to: [OCSS.Util.CmdLine](https://www.nuget.org/packages/OCSS.Util.CmdLine/)
